@@ -28,7 +28,7 @@ We have uploaded the LoRA-fine-tuned model to Hugging Face. If you want to skip 
 
 - **Base model:** [meta-llama/Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B)
 
-| Adapter | Hugging Face Repository | Description |
+| Adapter | Hugging Face Repository | 
 |---|---|
 | fb15k-237 | [ceylong/fb15k-237](https://huggingface.co/ceylong/fb15k-237) | 
 | wn18rr | [ceylong/wn18rr](https://huggingface.co/ceylong/wn18rr) | 

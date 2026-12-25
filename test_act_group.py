@@ -92,7 +92,7 @@ def dyna_kgc_generate_fixed_k(model, tokenizer, prompt, max_search=10):
             "first_token_prob": top_k_probs[0].item()
         })
     # --- Step 2: 迭代生成 ---
-    for _ in range(48): # max_new_tokens
+    for _ in range(64): # max_new_tokens
         new_beams = []
         for beam in active_beams:
             if beam["done"]:

@@ -24,7 +24,7 @@ This repository contains the official implementation for HR_ABF framework. Imple
 
 ## Model Weights
 
-We have uploaded the LoRA-fine-tuned model to Hugging Face. If you want to skip the fine-tuning stage, you can download it yourself. Both LoRA adapters are fine-tuned from the same base model:
+We have uploaded the LoRA-fine-tuned model of HRSS to Hugging Face. If you want to skip the fine-tuning stage, you can download it yourself. Both LoRA adapters are fine-tuned from the same base model:
 
 - **Base model:** [meta-llama/Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B)
 
